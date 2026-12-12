@@ -1,0 +1,42 @@
+{
+    "matchid": 3,
+    "team1": {
+        "name": "arno",
+        "players": {
+            "76561198376620562": "arno"
+        }
+    },
+    "team2": {
+        "name": "elluzkaa",
+        "players": {
+            "76561199062184217": "elluzkaa"
+        }
+    },
+    "num_maps": 1,
+    "maplist": [
+        "de_dust2"
+    ],
+    "map_sides": [
+        "knife"
+    ],
+    "spectators": {
+        "players": {
+            "76561198053473455": "[UC] SMM",
+            "76561199188776460": "[OBS] mAa4a",
+            "76561198367886994": "[TournOps] mAa4a",
+            "76561199062184217": "[OBS] elluzkaa",
+            "76561198421102481": "[ADMIN] fl1pzzy"
+        }
+    },
+    "clinch_series": true,
+    "players_per_team": "1",
+    "cvars": {
+        "mp_spec_swapplayersides": "1",
+        "hostname": "1v1 Test | arno vs elluzkaa",
+        "mp_friendlyfire": "1",
+        "tournament": "1v1 Test",
+        "stage": "Test"
+    },
+    "tournament": "1v1 Test",
+    "stage": "Test"
+}

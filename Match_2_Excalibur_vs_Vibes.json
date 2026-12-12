@@ -1,0 +1,52 @@
+{
+    "matchid": 2,
+    "team1": {
+        "name": "Excalibur",
+        "players": {
+            "76561199014337522": "scon",
+            "76561198202647875": "bobby666",
+            "76561198062744149": "Kõrvik",
+            "76561198256146115": "InC0M1Ng",
+            "76561198310547612": "pengu"
+        }
+    },
+    "team2": {
+        "name": "Vibes",
+        "players": {
+            "76561198037147623": "FjobX",
+            "76561198037278879": "Yan",
+            "76561198089174789": "Roc",
+            "76561198029485456": "whatsnxt",
+            "76561198069772395": "klaus"
+        }
+    },
+    "num_maps": 3,
+    "maplist": [
+        "de_ancient",
+        "de_mirage",
+        "de_dust2"
+    ],
+    "map_sides": [
+        "knife"
+    ],
+    "spectators": {
+        "players": {
+            "76561198053473455": "[UC] SMM",
+            "76561199188776460": "[OBS] mAa4a",
+            "76561198367886994": "[TournOps] mAa4a",
+            "76561199062184217": "[OBS] elluzkaa",
+            "76561198421102481": "[ADMIN] fl1pzzy"
+        }
+    },
+    "clinch_series": true,
+    "players_per_team": "5",
+    "cvars": {
+        "mp_spec_swapplayersides": "1",
+        "hostname": "kleverr Esiliiga Finals | 2 | Excalibur vs Vibes",
+        "mp_friendlyfire": "1",
+        "tournament": "kleverr Esiliiga Finals",
+        "stage": "Grand Final"
+    },
+    "tournament": "kleverr Esiliiga Finals",
+    "stage": "Grand Final"
+}

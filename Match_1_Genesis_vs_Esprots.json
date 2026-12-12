@@ -1,0 +1,52 @@
+{
+    "matchid": 1,
+    "team1": {
+        "name": "Genesis",
+        "players": {
+            "76561198044158601": "Cuba",
+            "76561198238813650": "kapa",
+            "76561198063444052": "RSK",
+            "76561198208533464": "M4rdik",
+            "76561198006920671": "Kirikuõpetaja"
+        }
+    },
+    "team2": {
+        "name": "Esprots",
+        "players": {
+            "76561198062569560": "zteeek",
+            "76561198255927687": "xezr",
+            "76561198057488569": "hY",
+            "76561198176594493": "kriips",
+            "76561198324747077": "tsutskam"
+        }
+    },
+    "num_maps": 3,
+    "maplist": [
+        "de_ancient",
+        "de_mirage",
+        "de_dust2"
+    ],
+    "map_sides": [
+        "knife"
+    ],
+    "spectators": {
+        "players": {
+            "76561198053473455": "[UC] SMM",
+            "76561199188776460": "[OBS] mAa4a",
+            "76561198367886994": "[TournOps] mAa4a",
+            "76561199062184217": "[OBS] elluzkaa",
+            "76561198421102481": "[ADMIN] fl1pzzy"
+        }
+    },
+    "clinch_series": true,
+    "players_per_team": "5",
+    "cvars": {
+        "mp_spec_swapplayersides": "1",
+        "hostname": "kleverr Meistriliga Season 5 Finals | 1 | Genesis vs Esprots",
+        "mp_friendlyfire": "1",
+        "tournament": "kleverr Meistriliga Season 5 Finals",
+        "stage": "Grand Final"
+    },
+    "tournament": "kleverr Meistriliga Season 5 Finals",
+    "stage": "Grand Final"
+}
