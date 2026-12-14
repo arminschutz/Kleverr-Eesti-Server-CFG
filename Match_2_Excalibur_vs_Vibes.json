@@ -22,12 +22,14 @@
     },
     "num_maps": 3,
     "maplist": [
+        "de_anubis",
         "de_ancient",
-        "de_mirage",
-        "de_dust2"
+        "de_inferno"
     ],
     "map_sides": [
-        "knife"
+    "knife",
+    "knife",
+    "knife"
     ],
     "spectators": {
         "players": {
